@@ -1,5 +1,7 @@
 # Super Gain Control Plugin
 
+a q-sys gain plugin to rule over all other gain plugins! built in metering, pre-fader listen channels, and runtime gain limiting!
+
 ## Input Pins
 - Input A
   - routed to Output A - Wet
@@ -26,6 +28,15 @@
     - soft conferencing hardware
     - recording hardware
     - an automixer that feeds hardware that needs this type of feed downstream
+- Metering
+  - Peak
+    - Output A
+    - Output B
+    - Output C
+  - RMS
+    - Output A
+    - Output B
+    - Output C
 
 ## Control Pins
 - Gain Input
