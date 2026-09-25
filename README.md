@@ -46,7 +46,7 @@ a q-sys gain plugin to rule over all other gain plugins! built in metering, pre-
   - force other objects to bend to the will of this gain object, output only
 - Mute
   - force or feed a mute using the input or output pins
-- Up
+- Increase
   - cause the gain to ramp up
-- Down
+- Decrease
   - cause the gain to ramp down
