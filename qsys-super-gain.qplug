@@ -781,11 +781,6 @@ if Controls then
     Peak['meter.3'].EventHandler = function(level) HandlePeakLevelChanged(level, 3) end
     Peak['select'].String = 'Peak'
   
-    for i, o in pairs(Controls['output_peak_meter']) do
-      print(i, o)
-      print(o.String, o.Value, o.Boolean)
-    end
-  
     RMS['meter.1'].EventHandler = function(level) HandleRMSLevelChanged(level, 1) end
     RMS['meter.2'].EventHandler = function(level) HandleRMSLevelChanged(level, 2) end
     RMS['meter.3'].EventHandler = function(level) HandleRMSLevelChanged(level, 3) end
